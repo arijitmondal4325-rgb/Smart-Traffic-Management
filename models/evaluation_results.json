@@ -1,0 +1,98 @@
+{
+  "scenario": "junction.rou.xml: off-peak 300-540 veh/h + peak 540-1080 veh/h",
+  "episodes": 3,
+  "seed": 7,
+  "period_seconds": 1000.0,
+  "metrics": {
+    "average_waiting_per_vehicle_s": {
+      "fixed_time": 441.59,
+      "rl": 109.53
+    },
+    "total_waiting_s": {
+      "fixed_time": 247293.0,
+      "rl": 62539.0
+    },
+    "average_queue_length": {
+      "fixed_time": 14.95,
+      "rl": 9.36
+    },
+    "max_queue_length": {
+      "fixed_time": 55.0,
+      "rl": 40.0
+    },
+    "throughput": {
+      "fixed_time": 560.0,
+      "rl": 571.0
+    },
+    "switch_count": {
+      "fixed_time": 22.0,
+      "rl": 55.0
+    },
+    "max_direction_wait_s": {
+      "fixed_time": 48.0,
+      "rl": 21.0
+    },
+    "safety_violations": {
+      "fixed_time": 0.0,
+      "rl": 0.0
+    }
+  },
+  "rl_details": {
+    "total_waiting_s": 62539.0,
+    "total_waiting_s_std": 0.0,
+    "average_total_waiting_s": 62.53900000000001,
+    "average_total_waiting_s_std": 7.105427357601002e-15,
+    "average_waiting_per_vehicle_s": 109.52539404553416,
+    "average_waiting_per_vehicle_s_std": 0.0,
+    "average_queue_length": 9.362,
+    "average_queue_length_std": 0.0,
+    "max_queue_length": 40.0,
+    "max_queue_length_std": 0.0,
+    "throughput": 571.0,
+    "throughput_std": 0.0,
+    "max_direction_wait_s": 21.0,
+    "max_direction_wait_s_std": 0.0,
+    "switch_count": 55.0,
+    "switch_count_std": 0.0,
+    "seconds": 1000.0,
+    "seconds_std": 0.0,
+    "safety_violations": 0.0,
+    "safety_violations_std": 0.0,
+    "episodes": 3,
+    "per_direction_max_wait_s": {
+      "North": 21.0,
+      "South": 20.0,
+      "East": 19.0,
+      "West": 18.0
+    }
+  },
+  "fixed_details": {
+    "total_waiting_s": 247293.0,
+    "total_waiting_s_std": 0.0,
+    "average_total_waiting_s": 247.293,
+    "average_total_waiting_s_std": 0.0,
+    "average_waiting_per_vehicle_s": 441.59464285714284,
+    "average_waiting_per_vehicle_s_std": 0.0,
+    "average_queue_length": 14.949999999999998,
+    "average_queue_length_std": 1.7763568394002505e-15,
+    "max_queue_length": 55.0,
+    "max_queue_length_std": 0.0,
+    "throughput": 560.0,
+    "throughput_std": 0.0,
+    "max_direction_wait_s": 48.0,
+    "max_direction_wait_s_std": 0.0,
+    "switch_count": 22.0,
+    "switch_count_std": 0.0,
+    "seconds": 1000.0,
+    "seconds_std": 0.0,
+    "safety_violations": 0.0,
+    "safety_violations_std": 0.0,
+    "episodes": 3,
+    "per_direction_max_wait_s": {
+      "North": 48.0,
+      "South": 45.0,
+      "East": 40.0,
+      "West": 48.0
+    }
+  }
+}

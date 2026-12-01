@@ -1,0 +1,47 @@
+<!-- generated on 2026-09-08 22:37:29.494804 by Eclipse SUMO sort_routes.py v1_27_0+0000-e238ea04b71
+  options: junction.rou.xml -o junction_sorted.rou.xml
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="car" accel="2.6" decel="4.5" sigma="0.5" length="5" maxSpeed="13.9" color="0,0,1"/>
+    <vType id="ambulance" vClass="emergency" guiShape="emergency" accel="4.0" decel="6.0" sigma="0" length="5" maxSpeed="20" speedFactor="1.3" color="1,1,1"/>
+    <route id="north_south" edges="north_center center_south"/>
+    <route id="south_north" edges="south_center center_north"/>
+    <route id="east_west" edges="east_center center_west"/>
+    <route id="west_east" edges="west_center center_east"/>
+    <route id="north_east" edges="north_center center_east"/>
+    <route id="south_west" edges="south_center center_west"/>
+    <route id="east_north" edges="east_center center_north"/>
+    <route id="west_south" edges="west_center center_south"/>
+    <route id="north_west" edges="north_center center_west"/>
+    <route id="south_east" edges="south_center center_east"/>
+    <route id="east_south" edges="east_center center_south"/>
+    <route id="west_north" edges="west_center center_north"/>
+    <flow id="n_straight" type="car" route="north_south" begin="0" end="500" vehsPerHour="300"/>
+    <flow id="n_left" type="car" route="north_west" begin="0" end="500" vehsPerHour="100"/>
+    <flow id="n_right" type="car" route="north_east" begin="0" end="500" vehsPerHour="100"/>
+    <flow id="s_straight" type="car" route="south_north" begin="0" end="500" vehsPerHour="300"/>
+    <flow id="s_left" type="car" route="south_east" begin="0" end="500" vehsPerHour="100"/>
+    <flow id="s_right" type="car" route="south_west" begin="0" end="500" vehsPerHour="100"/>
+    <flow id="e_straight" type="car" route="east_west" begin="0" end="500" vehsPerHour="180"/>
+    <flow id="e_left" type="car" route="east_south" begin="0" end="500" vehsPerHour="60"/>
+    <flow id="e_right" type="car" route="east_north" begin="0" end="500" vehsPerHour="60"/>
+    <flow id="w_straight" type="car" route="west_east" begin="0" end="500" vehsPerHour="180"/>
+    <flow id="w_left" type="car" route="west_north" begin="0" end="500" vehsPerHour="60"/>
+    <flow id="w_right" type="car" route="west_south" begin="0" end="500" vehsPerHour="60"/>
+    <vehicle id="ambulance_1" type="ambulance" route="south_north" depart="120" departLane="best"/>
+    <vehicle id="ambulance_2" type="ambulance" route="east_west" depart="420" departLane="best"/>
+    <flow id="pn_straight" type="car" route="north_south" begin="500" end="1000" vehsPerHour="540"/>
+    <flow id="pn_left" type="car" route="north_west" begin="500" end="1000" vehsPerHour="180"/>
+    <flow id="pn_right" type="car" route="north_east" begin="500" end="1000" vehsPerHour="180"/>
+    <flow id="ps_straight" type="car" route="south_north" begin="500" end="1000" vehsPerHour="540"/>
+    <flow id="ps_left" type="car" route="south_east" begin="500" end="1000" vehsPerHour="180"/>
+    <flow id="ps_right" type="car" route="south_west" begin="500" end="1000" vehsPerHour="180"/>
+    <flow id="pe_straight" type="car" route="east_west" begin="500" end="1000" vehsPerHour="360"/>
+    <flow id="pe_left" type="car" route="east_south" begin="500" end="1000" vehsPerHour="120"/>
+    <flow id="pe_right" type="car" route="east_north" begin="500" end="1000" vehsPerHour="120"/>
+    <flow id="pw_straight" type="car" route="west_east" begin="500" end="1000" vehsPerHour="360"/>
+    <flow id="pw_left" type="car" route="west_north" begin="500" end="1000" vehsPerHour="120"/>
+    <flow id="pw_right" type="car" route="west_south" begin="500" end="1000" vehsPerHour="120"/>
+    <vehicle id="ambulance_3" type="ambulance" route="north_east" depart="720" departLane="best"/>
+</routes>

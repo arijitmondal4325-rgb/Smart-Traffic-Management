@@ -1,0 +1,1 @@
+"""Vision package: video input, detection, tracking, and waiting-time estimation."""

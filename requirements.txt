@@ -1,0 +1,17 @@
+# Core data / ML / CV
+numpy>=1.26
+opencv-python>=4.9
+ultralytics>=8.3
+torch>=2.3
+
+# Simulation (RL training). traci is normally provided by the SUMO install
+# (https://sumo.dlr.de). If pip is used, `pip install traci` also works.
+traci>=1.18
+
+# Dashboard and visualisations
+streamlit>=1.40
+plotly>=5.24
+pandas>=2.2
+
+# Testing
+pytest>=8.0

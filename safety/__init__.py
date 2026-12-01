@@ -1,0 +1,1 @@
+"""Safety layer: converts model decisions into safe, controller-approved requests."""

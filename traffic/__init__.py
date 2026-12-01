@@ -1,0 +1,1 @@
+"""Traffic-domain components: phases, state representation, signal controller."""
